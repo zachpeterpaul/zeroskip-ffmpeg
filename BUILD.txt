@@ -1,0 +1,5 @@
+FFmpeg 9.1, built by ZeroSkip's Tools/build_ffmpeg.sh on 2026-12-07 with Xcode 26.0.1.
+Source: ffmpeg-9.1.tar.xz, sha256 1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433, unmodified.
+Configure flags (every slice; each adds its own --arch, --cc, --sysroot and -target):
+  --disable-everything --disable-programs --disable-doc --disable-network --disable-autodetect --disable-avdevice --disable-avformat --disable-avfilter --disable-swscale --disable-swresample --disable-asm --disable-debug --enable-decoder=wmav1,wmav2,wmapro,wmalossless,wmavoice --enable-shared --disable-static --enable-pic --install-name-dir=@rpath
+Licence: LGPL 2.1 or later (COPYING.LGPLv2.1 in the source).
